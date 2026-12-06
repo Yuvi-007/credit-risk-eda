@@ -29,14 +29,6 @@
 
 <p align="center">A 90-second walkthrough of the data, findings, tests and lending recommendations.</p>
 
-<!-- VIDEO: drag Credit-Risk-Analysis-What-Drives-Loan-Default.mp4 here on GitHub and
-     replace the line below with the link GitHub gives you -->
-
-<p align="center">
-  <a href="reports/video/Credit-Risk-Analysis-What-Drives-Loan-Default.mp4" title="Credit Risk Analysis: What Drives Loan Default? (video)"><img src="reports/video/brag.jpg" width="720" alt="Credit Risk Analysis: What Drives Loan Default? (video)" title="Credit Risk Analysis: What Drives Loan Default? (video)" /></a>
-  <br />
-  <sub>▶ Click to open the full video</sub>
-</p>
 
 ## At a glance
 
