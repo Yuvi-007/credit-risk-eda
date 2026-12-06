@@ -10,3 +10,6 @@ __pycache__/
 .ipynb_checkpoints/
 # node packages for building the presentation, anyone can reinstall them with npm install
 node_modules/
+
+# hyperframes video source (scenes, music copy, check reports); only the rendered outputs get committed
+reports/video/composition/

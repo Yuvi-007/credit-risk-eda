@@ -1,0 +1,1 @@
+8% of borrowers default. Which ones, and why? I ran EDA and 6 hypothesis tests on 307,511 loan applications: credit score is the strongest warning sign (28.2% vs 2.9% default). github.com/Yuvi-007/credit-risk-eda
