@@ -1,0 +1,10 @@
+# data files are too big for github, so skip them
+data/
+*.csv
+
+# our private python space, anyone can recreate it
+.venv/
+
+# junk files python and jupyter make by themselves
+__pycache__/
+.ipynb_checkpoints/
