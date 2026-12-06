@@ -53,3 +53,12 @@ Income on its own is a weak signal (only a 1.4 times gap).
 pip install -r requirements.txt
 ```
 Then put the CSV files in `data/`, open `notebooks/credit_risk_eda.ipynb` in Jupyter and choose **Run All**. Charts are saved to `reports/`.
+
+## Presentation
+The final deck is at `reports/presentation.pptx` (15 slides, with speaker notes). It is built from the charts in `reports/`, so run the notebook first if you change any chart. To rebuild it (needs Node.js):
+```
+cd scripts
+npm install
+node build_presentation.js
+```
+`python-pptx`, `Pillow`, `defusedxml` and `lxml` in `requirements.txt` are only needed for checking the slides, not for running the notebook.

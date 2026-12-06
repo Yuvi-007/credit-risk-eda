@@ -5,3 +5,9 @@ seaborn
 scipy
 statsmodels
 jupyter
+
+# pptx skill helpers (slide checks and validation for the presentation)
+python-pptx
+Pillow
+defusedxml
+lxml
